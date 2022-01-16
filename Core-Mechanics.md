@@ -46,6 +46,7 @@ Double Resistant attacks: Roll 2 damage dice and take the lowest. You cannot dea
  
  
 	Critical Hits
+
 Rolling a 1 is a critical success, while rolling a 20 is a critical failure. 
  
 Critical Hits act like Type Advantage. This stacks with super effective moves. 
